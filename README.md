@@ -8,8 +8,8 @@ I'm Jacqui, a Data Engineer living and working in Auckland, New Zealand.
  
 
 ---
-⏳ Year progress { ████████████████████████████▁▁ } 95.11 %
+⏳ Year progress { ████████████████████████████▁▁ } 95.45 %
 
-⏰ Updated on Mon, 14 Dec 2026 03:20:46 GMT
+⏰ Updated on Tue, 15 Dec 2026 09:32:52 GMT
 
 
